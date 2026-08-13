@@ -1,0 +1,11 @@
+@charset "utf-8";
+/* JavaScript無効時のフォールバック */
+.rv,.rv-line{opacity:1;transform:none;clip-path:none}
+.fork.draw .dot,.fork.draw .rd,.fork.draw .nm{opacity:1}
+.fork.draw .trunk,.fork.draw .branch{stroke-dasharray:none}
+.panel{display:block}
+.shop__bd,.faq__a{grid-template-rows:1fr}
+.iv__bd[hidden]{display:block!important}
+.iv__more{display:none}
+.mdl{display:none}
+
